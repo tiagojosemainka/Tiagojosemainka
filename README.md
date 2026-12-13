@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Frontend`**
 
-Me chamo Tiago José Mainka, tenho 40 anos e sou natural do Paraná. Concluí o ensino médio no Colégio João Gueno. Atualmente, estou estudando Desenvolvimento Front End e logo prazo Desenvolevdor Full Stack. Sou apaixonada por tecnologia.
+Me chamo Tiago José Mainka, tenho 40 anos e sou natural do Paraná. Concluí o ensino médio no Colégio João Gueno. Atualmente, estou estudando Desenvolvimento Front End e logo prazo Desenvolvedor Full Stack. Sou apaixonada por tecnologia.
 
 ### 🤖 Linguagens e Tecnologias
 
