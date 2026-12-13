@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Tiago Mainka
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/c00826e7-9ce7-4ba1-9c0c-6f25ca8c5ba1" /> Tiago Mainka
 
 **`Desenvolvedora Frontend`**
 
@@ -28,6 +28,5 @@ Me chamo Tiago José Mainka, tenho 40 anos e sou natural do Paraná. Concluí o 
     title="JavaScript"
     width="30px" 
     style="padding-right: 10px;"
-  />
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
